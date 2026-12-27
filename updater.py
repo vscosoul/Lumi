@@ -5,7 +5,7 @@ import tempfile
 import threading
 import urllib.request
 
-REPO = "TWOJ_LOGIN/lumi"  # <- wpisz swoj login z GitHuba
+REPO = "vscosoul/Lumi"  # <- wpisz swoj login z GitHuba
 VERSION = "1.6"
 
 
