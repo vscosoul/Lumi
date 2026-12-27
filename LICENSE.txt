@@ -1,6 +1,1 @@
-Lumi v1.2
-Produced by vscosoul. License by vscosoul.
 
-Free for personal use. You may share this installer for free; do not sell it.
-Provided as is, without warranty. Lumi is not affiliated with Spotify.
-Lumi uses open-source components under their own licenses.
